@@ -1,5 +1,5 @@
 {
-  "name": "@sunwood-ai-labs/github-kanban-mcp-server",
+  "name": "@iflow-mcp/github-kanban-mcp-server",
   "version": "0.2.0",
   "description": "A Model Context Protocol server for managing GitHub issues as Kanban using gh CLI",
   "main": "build/index.js",
